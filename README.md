@@ -80,8 +80,3 @@ Our Logistic Regression model yielded the following performance metrics on the t
 - **Factors Influencing Churn**: Based on exploratory data analysis, features like having a *month-to-month contract*, *higher monthly charges*, and the *lack of technical support* are strong indicators of potential churn.
 - **Limitations**: Logistic Regression is fundamentally a linear model. It assumes a linear relationship between the input variables and the log-odds of the target. As a result, it may struggle to capture highly complex, non-linear patterns or interactions between features that more advanced models (like Random Forests or Gradient Boosting) could easily exploit.
 
-<br>
-
-<div align="center">
-  <i>Submitted for AI-ML Assignment 2</i>
-</div>
